@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dackadress - Tienda de Ropa Online</title>
+    <link rel="stylesheet" href="css/estilo.css">
+</head>
+<body>
+    <!-- Header -->
+    <header>
+        <button class="menu-btn" onclick="toggleSidebar()">☰</button>
+        
+        <div class="search-container">
+            <input type="text" placeholder="Buscar...">
+            <button>🔍</button>
+        </div>
+        
+        <div class="logo">Dacka</div>
+        
+        <div class="header-actions">
+            <button class="user-btn">Usuario →</button>
+            <button class="cart-btn">🛒</button>
+        </div>
+    </header>
+
+    <!-- Sidebar -->
+    <div class="sidebar" id="sidebar">
+        <div class="sidebar-header">
+            <h2 style="color: #8B5A8E;">MENÚ</h2>
+            <button class="close-btn" onclick="toggleSidebar()">✕</button>
+        </div>
+        <nav>
+            <ul>
+                <li><a href="#inicio">Inicio</a></li>
+                <li><a href="#nuevo">Lo Más Nuevo</a></li>
+                <li><a href="#mujer">Mujer</a></li>
+                <li><a href="#hombre">Hombre</a></li>
+                <li><a href="#accesorios">Accesorios</a></li>
+                <li><a href="#ofertas">Ofertas</a></li>
+                <li><a href="#nosotros">Sobre Nosotros</a></li>
+                <li><a href="#contacto">Contacto</a></li>
+            </ul>
+        </nav>
+    </div>
+
+    <!-- Overlay -->
+    <div class="overlay" id="overlay" onclick="toggleSidebar()"></div>
+
+    <!-- Hero Section -->
+    <section class="hero" id="inicio">
+        <div class="hero-content">
+            <h1>Nueva Colección</h1>
+            <p>Descubre las últimas tendencias en moda</p>
+            <button class="cta-btn">Ver Colección</button>
+        </div>
+    </section>
+
+    <!-- Products Section -->
+    <section class="products-section" id="nuevo">
+        <h2 class="section-title">Lo Más Nuevo</h2>
+        <div class="products-grid">
+            <div class="product-card" id="producto1">
+                <div class="product-image"></div>
+                <div class="product-info">
+                    <h3 class="product-name">Buso Básico</h3>
+                    <p class="product-price">$8.500</p>
+                </div>
+            </div>
+            <div class="product-card" id="producto2">
+                <div class="product-image"></div>
+                <div class="product-info">
+                    <h3 class="product-name">Buso (tela Fina)</h3>
+                    <p class="product-price">$15.200</p>
+                </div>
+            </div>
+            <div class="product-card" id="producto3">
+                <div class="product-image"></div>
+                <div class="product-info">
+                    <h3 class="product-name">Remera clásica</h3>
+                    <p class="product-price">$12.800</p>
+                </div>
+            </div>
+            <div class="product-card" id="producto4">
+                <div class="product-image"></div>
+                <div class="product-info">
+                    <h3 class="product-name">Zapatilla Nike</h3>
+                    <p class="product-price">$22.500</p>
+                </div>
+            </div>
+            <div class="product-card" id="producto5">
+                <div class="product-image"></div>
+                <div class="product-info">
+                    <h3 class="product-name">Remera básica</h3>
+                    <p class="product-price">$9.800</p>
+                </div>
+            </div>
+            <div class="product-card" id="producto6">
+                <div class="product-image"></div>
+                <div class="product-info">
+                    <h3 class="product-name">Short Deportivo</h3>
+                    <p class="product-price">$6.500</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer id="contacto">
+        <div class="footer-content">
+            <div class="footer-info">
+                <p>Av Advincula 912, Pilar, Buenos Aires</p>
+                <p class="contact-info">ungamalxd@gmail.com</p>
+                <p class="contact-info">+54 9 1154379182</p>
+            </div>
+            <div class="social-links">
+                <a href="#">🎵</a>
+                <a href="#">📷</a>
+                <a href="#">📞</a>
+            </div>
+            <p class="copyright">© copyright 2025 Tienda M&N<br>Todos los derechos reservados.</p>
+        </div>
+    </footer>
+
+    <script src="js/main.js"></script>
+</body>
+</html>
